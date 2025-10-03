@@ -1,0 +1,14 @@
+INSIGHTS FOR SUPERSTORE ANALYSIS: 
+
+
+->Technology leads sales across categories with about 4.7M, followed by Furniture (4.1M) and Office Supplies (3.8M).
+
+->The Central region dominates sales, contributing over 22% of total revenue.
+
+->Sales show a steady upward trend across the year, peaking in December.
+
+->South region is the second-largest contributor with around 12.6% of total sales, showing it’s an important market after Central.
+
+->July saw a noticeable dip in sales compared to June, before bouncing back in August.
+
+->Smaller regions like East, West, and Central Asia each contribute less than 6% of total sales, suggesting untapped growth potential.
